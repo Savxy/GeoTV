@@ -1,0 +1,20 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "savxy.geotv",
+    "name": "geotv",
+    "developer": "savxy",
+    "description": "Juega y navega por los menús con el control de tu Android TV.",
+    "settings": {
+        "velocidad-cursor": {
+            "type": "int",
+            "name": "Velocidad del cursor",
+            "default": 20,
+            "min": 5,
+            "max": 60
+        }
+    }
+}
