@@ -1,0 +1,20 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "tv.control-remoto",
+    "name": "Control Android TV",
+    "developer": "TV",
+    "description": "Juega y navega por los menús con el control de tu Android TV.",
+    "settings": {
+        "velocidad-cursor": {
+            "type": "int",
+            "name": "Velocidad del cursor",
+            "default": 20,
+            "min": 5,
+            "max": 60
+        }
+    }
+}
