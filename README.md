@@ -2,11 +2,10 @@
 
 Play Geometry Dash on your Android TV with the TV remote or a gamepad. A [Geode](https://geode-sdk.org) mod by **savxy**.
 
-> **Status:** early version. It has not been tested on a real device yet.
-
 ## Features
 
 - On-screen cursor to use the menus without a touchscreen
+- Scroll mode for level lists and long pages
 - Jump, move and pause with your remote or gamepad
 - Assign your own OK button if the mod doesn't recognize it
 
@@ -21,14 +20,15 @@ Play Geometry Dash on your Android TV with the TV remote or a gamepad. A [Geode]
 | Start (gamepad) | No action | Pause |
 | Back | Game default | Game default |
 
-- **Drag or scroll:** hold OK and use the arrows (only if your remote can send both at once).
+- **Scroll:** hold OK for about half a second (the cursor turns blue). Up/Down scroll, Left/Right move the cursor, and OK returns to the pointer.
+- **Drag:** hold OK and use the arrows (only if your remote can send both at once).
 - **OK not working?** Hold it for 1 second and release. The mod saves it as your OK button.
 
 ## Requirements
 
 - Android TV (32-bit or 64-bit)
 - Your own copy of Geometry Dash 2.2091
-- [Geode Android Launcher](https://github.com/geode-sdk/android-launcher) with Geode 6.1.0 or newer
+- [Geode Android Launcher](https://github.com/geode-sdk/android-launcher) with Geode 6.0.0 or newer
 
 ## Installation
 
