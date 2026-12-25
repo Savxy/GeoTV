@@ -1,6 +1,6 @@
 # geotv
 
-[English](README.md) | **Español**
+[Ingles](README.md) | **Español**
 
 Juega Geometry Dash en tu Android TV con el control de la tele o un gamepad. Un mod de [Geode](https://geode-sdk.org) creado por **savxy**.
 
