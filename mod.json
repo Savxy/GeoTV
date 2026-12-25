@@ -3,7 +3,7 @@
     "gd": {
         "android": "2.2091"
     },
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "id": "savxy.geotv",
     "name": "geotv",
     "developer": "savxy",
@@ -15,6 +15,15 @@
             "default": 20,
             "min": 5,
             "max": 60
+        },
+        "idioma": {
+            "type": "string",
+            "name": "Idioma",
+            "default": "ES",
+            "one-of": [
+                "ES",
+                "EN"
+            ]
         }
     }
 }
