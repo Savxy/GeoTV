@@ -6,7 +6,7 @@
     "version": "v1.1.0",
     "id": "savxy.geotv",
     "name": "geotv",
-    "developer": "savxy",
+    "developer": "Savxy",
     "description": "Juega y navega por los menús con el control de tu Android TV.",
     "settings": {
         "velocidad-cursor": {
