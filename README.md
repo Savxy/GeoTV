@@ -1,12 +1,16 @@
 # geotv
 
+**English** | [Español](README.es.md)
+
 Play Geometry Dash on your Android TV with the TV remote or a gamepad. A [Geode](https://geode-sdk.org) mod by **savxy**.
 
 ## Features
 
 - On-screen cursor to use the menus without a touchscreen
 - Scroll mode for level lists and long pages
+- Platform mode: jump with the 8 button
 - Jump, move and pause with your remote or gamepad
+- Settings and messages in Spanish or English
 - Assign your own OK button if the mod doesn't recognize it
 
 ## Controls
@@ -15,12 +19,13 @@ Play Geometry Dash on your Android TV with the TV remote or a gamepad. A [Geode]
 | --- | --- | --- |
 | Up | Move cursor up | Jump |
 | Down | Move cursor down | Pause |
-| Left / Right | Move cursor | Move (platformer mode) |
+| Left / Right | Move cursor | Move (platformer levels) |
 | OK / A | Click | Jump |
 | Start (gamepad) | No action | Pause |
 | Back | Game default | Game default |
 
-- **Scroll:** hold OK for about half a second (the cursor turns blue). Up/Down scroll, Left/Right move the cursor, and OK returns to the pointer.
+- **Scroll mode:** hold OK for about half a second (the cursor turns blue). The arrows scroll up, down, left and right. Press OK to return to the pointer.
+- **Platform mode:** hold 8 for about half a second (the cursor turns dark green in menus). While playing, 8 jumps and Left/Right move. Hold 8 in a menu or the pause screen to turn it off.
 - **Drag:** hold OK and use the arrows (only if your remote can send both at once).
 - **OK not working?** Hold it for 1 second and release. The mod saves it as your OK button.
 
@@ -42,7 +47,8 @@ Push this repository to GitHub. The included workflow (`.github/workflows/build.
 
 ## Settings
 
-- **Cursor speed** (shown in game as `Velocidad del cursor`): distance per press, from 5 to 60. Default: 20.
+- **Cursor speed:** distance per press, from 5 to 60. Default: 20.
+- **Language:** ES (default) or EN for setting names and messages. Press Apply after changing it.
 
 ## Troubleshooting
 
